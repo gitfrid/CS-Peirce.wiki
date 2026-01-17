@@ -1,4 +1,4 @@
-# The Outstanding Meaning of C.S Peirce and this Script
+# The Outstanding Meaning of This Script
 
 This project is not just a computational tool — it is **a living embodiment** of Charles Sanders Peirce’s entire philosophy of mathematical inquiry, turned into executable code.
 
@@ -19,11 +19,11 @@ It is one of the very few (if not the only) programs that actually **executes** 
 ### 2. It draws its own independent path to a known mathematical result
 Starting from almost nothing (even numbers + primality), the script first draws its own internal probabilistic/diagrammatic map — evolving relations, cuts, abstractions, and flows through repeated theorematic experimentation and self-reflection.
 
-From that independent journey, it **converges** to (rediscovers) the exact same famous Hardy–Littlewood asymptotic formula that professional number theorists reached in 1923 through a completely different route (circle method, Fourier analysis, singular series).
+From that independent journey, it **converges** to the conviction that the Goldbach conjecture holds with high confidence. It then recognizes that this conviction aligns with the exact same famous Hardy–Littlewood asymptotic formula that professional number theorists reached in 1923 through a completely different route (circle method, Fourier analysis, singular series).
 
-**The script draws its own independent diagrammatic and probabilistic path through abduction, existential graph manipulation, and inductive habit formation — and from that internal journey, it arrives at (rediscovers) the same famous asymptotic formula (Hardy–Littlewood, 1923) as the symbolic endpoint of its inquiry process.**
+**The script draws its own independent diagrammatic and probabilistic path through abduction, existential graph manipulation, and inductive habit formation — and from that internal journey, it recognizes that the resulting habit matches the famous asymptotic formula (Hardy–Littlewood, 1923) as the symbolic endpoint of its inquiry process.**
 
-This convergence without prior hard-coding is a striking illustration that Peirce's logic of diagrams and habits can constitute a genuine, alternative route to established mathematical truth.
+This convergence without deriving the formula from first principles is a striking illustration that Peirce's logic of diagrams and habits can constitute a genuine, alternative route to established mathematical truth.
 
 ### 3. It bridges two worlds that almost never meet
 - **Analytic number theory** — rigorous, symbolic, proof-oriented
