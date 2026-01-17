@@ -1,6 +1,4 @@
-# The Outstanding Meaning of This Script
-
-This project is not just a computational tool — it is **a living embodiment** of Charles Sanders Peirce’s entire philosophy of mathematical inquiry, turned into executable code.
+The Outstanding Meaning of This project is not just a computational tool — it is **a living embodiment** of Charles Sanders Peirce’s entire philosophy of mathematical inquiry, turned into executable code.
 
 ## Core Significance
 
