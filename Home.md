@@ -31,6 +31,8 @@ This convergence without prior hard-coding is a striking illustration that Peirc
 
 The script acts as a **working translator** between them: it starts in Peirce’s world of diagrams and habits, draws its own path, and ends in the symbolic notation mathematicians publish in journals.
 
+**The deductive path (Existential Graphs Beta/Gamma/Delta) is fully logged in** [peirce_lemmas.log](https://raw.githubusercontent.com/gitfrid/CS-Peirce/refs/heads/main/logs/peirce_lemmas.log) — allowing independent verification of the reasoning chain from existence to governed habit.
+
 ### 4. It models mathematical knowledge as fallible yet convergent habit
 Unlike proof engines that claim certainty, this script remains explicitly Peircean:
 - Warns on weak convergence or RH-dependence
