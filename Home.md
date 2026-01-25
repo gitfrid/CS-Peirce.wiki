@@ -119,6 +119,36 @@ We evaluate standard modal axioms **inside LG‑PST semantics**, not Kripke fram
 
 - **T (Actuality)**: `□p → p` holds because `A ∈ P` (the actual state is itself a lawful PST). Thus anything necessary (true in every PST) is true at the actual state.
 
+<details>
+<summary><strong>Refined: Indexed / Dynamic LG-PST (click to expand)</strong></summary>
+
+To capture **evolving laws**, introduce **stages / habit crystallization**:
+
+- Let Σ, ≤ be a poset of **stages** (time, habit formation, crystallization events)  
+- A **dynamic LG-PST model** is:
+
+M = <A, {L_s}, {S_s}, {P_s}, V, ≤>
+
+- P_s = { p ∈ S_s | p satisfies L_s } — PSTs at stage s  
+- Monotonicity: s ≤ t ⇒ L_s ⊆ L_t (habits accumulate)  
+- Necessity at stage s (actual state A_s ∈ P_s):
+
+  □φ is true at stage s iff for all t ≥ s and all p ∈ P_t: φ holds at p
+
+**Why this blocks S4/S5:**
+
+- S4 fails: □p may hold at s, but □□p fails at t > s if later P_t excludes some p  
+- S5 fails: Early ◇p may hold at s, but □◇p fails at later t if L_t rules out p
+
+**Worked example (gravity law crystallization):**
+
+- Stage s₀: P_{s₀} includes chaotic falling apples → ◇"apples sometimes don't fall" holds  
+- Stage s₁: L_{s₁} = inverse-square law → P_{s₁} excludes non-falling apples → □"apples fall" holds, □◇"apples sometimes don't fall" fails
+
+Dynamic LG-PST captures **forward-looking, law-evolving modality**, consistent with Peirce’s fallible habits.
+
+</details>
+
 ---
 
 ### 2. Why S4 fails
