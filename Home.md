@@ -119,6 +119,8 @@ We evaluate standard modal axioms **inside LG‑PST semantics**, not Kripke fram
 
 - **T (Actuality)**: `□p → p` holds because `A ∈ P` (the actual state is itself a lawful PST). Thus anything necessary (true in every PST) is true at the actual state.
 
+### 2. Why S4 and S5 can be “tricky”
+
 <details>
 <summary><strong>Refined: Indexed / Dynamic LG-PST (click to expand)</strong></summary>
 
